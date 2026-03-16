@@ -1,18 +1,23 @@
-# React + Vite
+# 📘 Student CV Viewer – TP React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Application réalisée dans le cadre du module **2FRNT – Développement Frontend Avancé** à l’École Hexagone.  
+L’objectif du TP est de construire une première version d’une **CVthèque** en React, affichant le CV d’un étudiant sous forme de composants réutilisables.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Fonctionnalités
 
-## React Compiler
+Cette application React affiche :
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- Le **profil complet** d’un étudiant (nom, âge, titre, localisation, biographie)
+- Une **liste de compétences** avec un niveau représenté par des étoiles
+- Une **liste de projets** sous forme de cartes
+- Une architecture claire et modulaire basée sur des composants React
 
-Note: This will impact Vite dev & build performances.
+Toutes les données sont statiques et définies dans le composant racine `App.jsx`.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🧩 Architecture des composants
+
+L’application suit strictement la structure demandée dans le TP :
